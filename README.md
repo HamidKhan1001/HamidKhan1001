@@ -15,10 +15,13 @@ B.Sc. Software Engineering at UET Peshawar. Co-organizer of CNCF Community Pesha
 
 I like reading a codebase until I understand why it is the way it is, then fixing what is actually broken. I try to write tests that fail before the fix.
 
-**[OpenEverest](https://github.com/openeverest/openeverest)** (Go, Kubernetes): database provisioning on Kubernetes. Three merged PRs, all about errors that were swallowed or unhelpful.
+**[OpenEverest](https://github.com/openeverest/openeverest)** (Go, Kubernetes): database provisioning on Kubernetes. Three merged PRs in the core repo, all about errors that were swallowed or unhelpful, plus a merged fix in the MongoDB provider.
 - [#3118](https://github.com/openeverest/openeverest/pull/3118): report the actual assignee and likely cause when a delegated assign fails, instead of a generic error.
 - [#2943](https://github.com/openeverest/openeverest/pull/2943): return previously dropped errors from the monitoring instance handler so failures reach controller-runtime.
 - [#2945](https://github.com/openeverest/openeverest/pull/2945): the same fix for the monitoring config secret update, backported to v2.
+- [provider-percona-server-mongodb#107](https://github.com/openeverest/provider-percona-server-mongodb/pull/107): map Backup/Restore timestamps from the operator's real status instead of guessing.
+
+**[tldr-pages](https://github.com/tldr-pages/tldr)**: merged new pages for `docker-container-restart`, `docker-restart` and `brew-deps` ([#25445](https://github.com/tldr-pages/tldr/pull/25445), [#25417](https://github.com/tldr-pages/tldr/pull/25417)).
 
 **[AOSSIE](https://github.com/AOSSIE-Org)**: EduAid, a setup audit and a fix for an invalid PyTorch version pin that broke fresh installs. Resonate, a diagnosis of a memory leak in GSAP timeline cleanup.
 

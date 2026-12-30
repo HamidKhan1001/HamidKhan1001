@@ -18,7 +18,6 @@ B.Sc. Software Engineering at UET Peshawar · Co-organizer of CNCF Community Pes
 | **Open right now** | 7 PRs: OpenEverest (2), Privateer docs (3), EduAid (2) |
 | **Focus** | Kubernetes operators, reliability, AI security tooling |
 | **Working in** | Go, Python, TypeScript |
-| **Looking for** | Mentored open source work (GSoC, LFX) and backend internships |
 
 ## How I work
 

@@ -1,8 +1,8 @@
-# Hamid Naeem Khan
+# Hi, I'm Hamid 👋
 
-Backend engineer in Peshawar, Pakistan. I write Go and Python, mostly around Kubernetes operators, databases and developer tooling, and I learn by fixing real bugs in open source projects.
+**Backend engineer in Peshawar, Pakistan.** I write Go and Python, mostly around Kubernetes operators, databases and developer tooling, and I learn by fixing real bugs in open source projects.
 
-B.Sc. Software Engineering at UET Peshawar. Co-organizer of CNCF Community Peshawar.
+B.Sc. Software Engineering at UET Peshawar · Co-organizer of CNCF Community Peshawar
 
 <p>
   <a href="https://hamidnaeemkhan.tech/"><img src="https://img.shields.io/badge/Portfolio-hamidnaeemkhan.tech-111?style=flat-square" alt="Portfolio" /></a>
@@ -10,9 +10,24 @@ B.Sc. Software Engineering at UET Peshawar. Co-organizer of CNCF Community Pesha
   <a href="https://leetcode.com/u/hamidkhan1001/"><img src="https://img.shields.io/badge/LeetCode-1c1c1c?style=flat-square&logo=leetcode&logoColor=ffa116" alt="LeetCode" /></a>
 </p>
 
-## Open source
+## At a glance
 
-I read a codebase until I know why it is shaped the way it is, then fix what is actually broken. Where I can, I write the test that fails before the fix.
+| | |
+|---|---|
+| **Merged open source PRs** | 12 across 5 projects: OpenEverest (4), Privateer (3), PyRIT (2), tldr-pages (2), CNCF Peshawar (1) |
+| **Open right now** | 7 PRs: OpenEverest (2), Privateer docs (3), EduAid (2) |
+| **Focus** | Kubernetes operators, reliability, AI security tooling |
+| **Working in** | Go, Python, TypeScript |
+| **Looking for** | Mentored open source work (GSoC, LFX) and backend internships |
+
+## How I work
+
+- **Read first.** I read a codebase until I know why it is shaped the way it is, then fix what is actually broken.
+- **Test first.** Where I can, I write the test that fails before the fix.
+- **Small and reviewable.** One problem per PR, with the reasoning written down so a maintainer can say yes quickly.
+- **Fail loudly.** I like boring, predictable software that reports errors instead of swallowing them.
+
+## Open source
 
 **[OpenEverest](https://github.com/openeverest/openeverest)** (Go, Kubernetes): database provisioning on Kubernetes. Three merged PRs in the core repo, all about errors that were swallowed or unhelpful, plus a merged change in the MongoDB provider.
 - [#3118](https://github.com/openeverest/openeverest/pull/3118): name the real assignee and likely cause when a delegated assign fails, instead of a generic error.
@@ -55,4 +70,6 @@ I write up what I learn, including review comments and my own mistakes: [Tales o
   <img src="https://skillicons.dev/icons?i=go,py,ts,kubernetes,docker,linux,postgres,redis,fastapi,nodejs&perline=10" alt="Go, Python, TypeScript, Kubernetes, Docker, Linux, PostgreSQL, Redis, FastAPI, Node.js" />
 </p>
 
-I like boring, predictable software, the kind that fails loudly instead of quietly.
+## Find me
+
+[Portfolio](https://hamidnaeemkhan.tech/) · [LinkedIn](https://www.linkedin.com/in/hamid-naeem-khan-278413402/) · [LeetCode](https://leetcode.com/u/hamidkhan1001/) · [Blog: Open Source Journey](https://github.com/HamidKhan1001/opensource-journey)

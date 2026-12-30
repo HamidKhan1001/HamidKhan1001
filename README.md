@@ -19,14 +19,20 @@ I read a codebase until I know why it is shaped the way it is, then fix what is 
 - [#2943](https://github.com/openeverest/openeverest/pull/2943): return previously dropped errors from the monitoring instance handler so failures reach controller-runtime.
 - [#2945](https://github.com/openeverest/openeverest/pull/2945): the same fix for the monitoring config secret update, backported to v2.
 - [provider-percona-server-mongodb#107](https://github.com/openeverest/provider-percona-server-mongodb/pull/107): map Backup and Restore timestamps from the operator's real status instead of guessing.
+- Open: [#2995](https://github.com/openeverest/openeverest/pull/2995) (resource limits on the restore job container) and [#3203](https://github.com/openeverest/openeverest/pull/3203) (docs: configure Tilt before starting it).
 
 **[PyRIT](https://github.com/microsoft/PyRIT)** (Python, Microsoft's AI red-teaming toolkit): two merged PRs. [#4718](https://github.com/microsoft/PyRIT/pull/4718) declares the audio input a target needs, so a text-only target is rejected up front and not halfway through a run. [#5060](https://github.com/microsoft/PyRIT/pull/5060) makes a helper's parameters keyword-only.
 
-**[Privateer](https://github.com/privateerproj) (OpenSSF)**: an open docs PR that documents the exit codes of `pvtr run` ([pvtr#407](https://github.com/privateerproj/pvtr/pull/407)). I also traced why catalog warnings showed up in the GitHub repo scanner to a plugin built against an older SDK (fixed upstream in v0.34.0). Nothing merged there yet.
+**[Privateer](https://github.com/privateerproj) (OpenSSF)**: three merged PRs.
+- [pvtr#407](https://github.com/privateerproj/pvtr/pull/407): document the exit codes of `pvtr run`.
+- [privateer-sdk#703](https://github.com/privateerproj/privateer-sdk/pull/703): `uninstall` and `verify` exit with code 4 when the named plugin is not installed.
+- [site#47](https://github.com/privateerproj/site/pull/47): the install script asks before adding `pvtr` to PATH.
+
+Three more docs PRs are open on the site ([#44](https://github.com/privateerproj/site/pull/44), [#45](https://github.com/privateerproj/site/pull/45), [#46](https://github.com/privateerproj/site/pull/46)).
 
 **[tldr-pages](https://github.com/tldr-pages/tldr)**: merged pages for `docker-container-restart`, `docker-restart` and `brew-deps` ([#25445](https://github.com/tldr-pages/tldr/pull/25445), [#25417](https://github.com/tldr-pages/tldr/pull/25417)).
 
-**[AOSSIE](https://github.com/AOSSIE-Org)**: open PRs on EduAid (a setup audit, and an invalid PyTorch version pin that broke fresh installs).
+**[AOSSIE](https://github.com/AOSSIE-Org)**: two open PRs on EduAid, [#433](https://github.com/AOSSIE-Org/EduAid/pull/433) (an invalid PyTorch version pin that broke fresh installs) and [#462](https://github.com/AOSSIE-Org/EduAid/pull/462) (handle a missing Sense2Vec model and invalid Google credentials without crashing).
 
 I write up what I learn, including review comments and my own mistakes: [Tales of OpenEverest](https://github.com/HamidKhan1001/TalesOfOpenEverest) and [Open Source Journey](https://github.com/HamidKhan1001/opensource-journey).
 
@@ -39,8 +45,9 @@ I write up what I learn, including review comments and my own mistakes: [Tales o
 | [system-design-distributed-cache](https://github.com/HamidKhan1001/system-design-distributed-cache) | LRU and LFU with O(1) operations, a stampede shield and a sharded wrapper, with benchmarks. The README says plainly where it is not a real distributed system. |
 | [system-design-rate-limiter-cluster](https://github.com/HamidKhan1001/system-design-rate-limiter-cluster) | Redis token bucket, one atomic Lua script per decision. Measured on a real Redis: exactly the bucket's capacity is allowed with 32 threads on one key. |
 | [url_shortner](https://github.com/HamidKhan1001/url_shortner) | URL shortener in Go: Gin, PostgreSQL, Redis cache, Docker Compose, CI, graceful shutdown. |
-
-More in the [system-design series](https://github.com/HamidKhan1001?tab=repositories&q=system-design).
+| [tour-of-privateer-demo](https://github.com/HamidKhan1001/tour-of-privateer-demo) | Prototype interactive tutorial for the Privateer `pvtr` CLI. Every lesson is re-checked daily against a real `pvtr` build from main. |
+| [campus-expert-tracker](https://github.com/HamidKhan1001/campus-expert-tracker) | Unofficial, local-only progress tracker for the GitHub Campus Expert training. |
+| [NASA Space Apps (Peshawar)](https://github.com/HamidKhan1001/NASA_Space_Apps_Challenge) | Decision-support web tool that combines NASA Earth observation data with local agricultural indicators to help farmers compare crop-rotation strategies. |
 
 ## Stack
 
